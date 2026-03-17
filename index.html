@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Александр Рожников — Скульптор</title>
+    <meta
+      name="description"
+      content="Премиальный front-end прототип сайта-портфолио скульптора Александра Рожникова."
+    />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="site-mark" href="#hero" aria-label="Александр Рожников">
+          <span class="site-mark__monogram">AR</span>
+          <span class="site-mark__text">
+            <strong>Александр Рожников</strong>
+            <small>Скульптор</small>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="#featured">Работы</a>
+          <a href="#about">О мастере</a>
+          <a href="#recognition">Признание</a>
+          <a href="#contact">Контакт</a>
+        </nav>
+      </header>
+
+      <main>
+        <!-- Hero Section -->
+        <section class="hero section" id="hero" data-reveal>
+          <div class="hero__backdrop" aria-hidden="true">
+            <div class="hero__aura"></div>
+            <div class="hero__artifact">
+              <div class="hero__artifact-core"></div>
+              <span class="hero__artifact-label">монументальная пластика</span>
+            </div>
+          </div>
+
+          <div class="hero__content">
+            <p class="eyebrow">Городская, монументальная и интерьерная скульптура</p>
+            <h1>Александр Рожников</h1>
+            <p class="hero__lead">
+              Скульптор. Монументальная, городская и интерьерная пластика.
+            </p>
+            <p class="hero__text">
+              Работы для общественных пространств, частных коллекций и памятных
+              проектов, где художественная выразительность сочетается с архитектурным
+              масштабом и уважением к месту.
+            </p>
+
+            <div class="hero__actions">
+              <a class="button button--primary" href="#featured">Смотреть работы</a>
+              <a class="button button--ghost" href="#contact">Связаться</a>
+            </div>
+          </div>
+
+          <aside class="hero__panel">
+            <div class="hero__panel-top">
+              <span>Избранная практика</span>
+              <strong>Пластика как часть пространства</strong>
+            </div>
+
+            <div class="hero__metrics">
+              <article>
+                <strong>Общественные пространства</strong>
+                <p>Городские акценты, мемориальные ансамбли, архитектурные доминанты.</p>
+              </article>
+              <article>
+                <strong>Частные коллекции</strong>
+                <p>Камерные работы с музейной пластической дисциплиной и фактурой.</p>
+              </article>
+              <article>
+                <strong>Памятные проекты</strong>
+                <p>Сдержанный образ, уважение к истории, точная художественная интонация.</p>
+              </article>
+            </div>
+          </aside>
+        </section>
+
+        <!-- Geography / Map Section -->
+        <section class="section section-grid" id="geography" data-reveal>
+          <div class="section-copy">
+            <p class="eyebrow">География работ</p>
+            <h2>Карта установленных проектов</h2>
+            <p>
+              Демонстрационный интерактивный блок без внешних карт. Он показывает идею
+              масштаба: работы живут не в одном городе, а в разных контекстах и
+              пространствах.
+            </p>
+          </div>
+
+          <div class="map-showcase">
+            <div class="map-canvas" aria-label="Схематичная карта работ">
+              <div class="map-canvas__grid"></div>
+              <div class="map-canvas__contour map-canvas__contour--one"></div>
+              <div class="map-canvas__contour map-canvas__contour--two"></div>
+              <div class="map-canvas__points" id="mapPoints"></div>
+            </div>
+
+            <article class="map-card" id="mapCard" aria-live="polite"></article>
+          </div>
+        </section>
+
+        <!-- Directions / Categories Section -->
+        <section class="section" id="directions" data-reveal>
+          <div class="section-copy section-copy--wide">
+            <p class="eyebrow">Направления</p>
+            <h2>Портфолио, собранное по типам художественных задач</h2>
+            <p>
+              Структура помогает быстро перейти к нужному масштабу проекта: от
+              городской пластики до интерьерных объектов и памятных знаков.
+            </p>
+          </div>
+
+          <div class="directions-grid" id="directionsGrid"></div>
+        </section>
+
+        <!-- Featured Works Section -->
+        <section class="section" id="featured" data-reveal>
+          <div class="section-copy section-copy--split">
+            <div>
+              <p class="eyebrow">Избранные работы</p>
+              <h2>Curated portfolio ключевых проектов</h2>
+            </div>
+            <p>
+              Не поток изображений, а отобранные примеры, где видны масштаб,
+              контекст и художественная дисциплина.
+            </p>
+          </div>
+
+          <div class="works-grid" id="worksGrid"></div>
+        </section>
+
+        <!-- About The Master Section -->
+        <section class="section about-section" id="about" data-reveal>
+          <div class="about-portrait">
+            <div class="portrait-frame">
+              <span>портретная заглушка</span>
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <p class="eyebrow">О мастере</p>
+            <h2>Автор, работающий на пересечении художественной пластики и городской памяти</h2>
+            <p class="about-copy__lead">
+              Практика Александра Рожникова соединяет монументальность, точность формы
+              и уважение к архитектурному контексту. В центре внимания не эффект,
+              а образ, который сохраняет достоинство времени и пространства.
+            </p>
+
+            <div class="about-facts" id="aboutFacts"></div>
+          </div>
+        </section>
+
+        <!-- Recognition / Awards / Trust Section -->
+        <section class="section" id="recognition" data-reveal>
+          <div class="section-copy section-copy--split">
+            <div>
+              <p class="eyebrow">Признание</p>
+              <h2>Профессиональный и культурный статус</h2>
+            </div>
+            <p>
+              Блок доверия собран как editorial-лента: награды, выставки,
+              публикации, коллекции и институциональное внимание.
+            </p>
+          </div>
+
+          <div class="recognition-timeline" id="recognitionTimeline"></div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="section" id="process" data-reveal>
+          <div class="section-copy section-copy--split">
+            <div>
+              <p class="eyebrow">Процесс</p>
+              <h2>Понятный путь от идеи до установки</h2>
+            </div>
+            <p>
+              Этот блок показывает, что за художественным результатом стоит ясная,
+              профессиональная и управляемая работа над проектом.
+            </p>
+          </div>
+
+          <div class="process-line" id="processLine"></div>
+        </section>
+
+        <!-- Workshop / Production Section -->
+        <section class="section workshop-section" id="workshop" data-reveal>
+          <div class="section-copy section-copy--split">
+            <div>
+              <p class="eyebrow">Мастерская и производство</p>
+              <h2>Материал, ремесло и производственная дисциплина</h2>
+            </div>
+            <p>
+              Сильный визуальный блок о том, что за автором стоит не только идея,
+              но и реальный путь воплощения: моделирование, литейная культура,
+              ручная доработка и монтаж.
+            </p>
+          </div>
+
+          <div class="workshop-layout">
+            <div class="workshop-gallery" id="workshopGallery"></div>
+            <article class="workshop-note">
+              <span class="eyebrow eyebrow--muted">Производственная база</span>
+              <p>
+                Мастерская рассчитана на работу с крупным форматом, фактурными
+                материалами и несколькими стадиями исполнения. Это позволяет вести
+                проект последовательно: от модели и инженерной подготовки до
+                финишной пластической обработки и установки.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Media Section -->
+        <section class="section" id="media" data-reveal>
+          <div class="section-copy section-copy--split">
+            <div>
+              <p class="eyebrow">Медиа</p>
+              <h2>Публикации и события</h2>
+            </div>
+            <p>
+              Раздел собран как curated media, без ощущения новостной ленты и
+              шумной редакционной подачи.
+            </p>
+          </div>
+
+          <div class="media-grid" id="mediaGrid"></div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact" data-reveal>
+          <div class="contact-copy">
+            <p class="eyebrow">Контакт</p>
+            <h2>Для частного запроса, проектного обсуждения или личного контакта</h2>
+            <p>
+              Спокойный контактный сценарий без формы давления. Подходит для
+              переписки после знакомства, выставки или профессиональной рекомендации.
+            </p>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card__line">
+              <span>Email</span>
+              <a href="mailto:studio@rozhnikov.example">studio@rozhnikov.example</a>
+            </div>
+            <div class="contact-card__line">
+              <span>Телефон</span>
+              <a href="tel:+79000000000">+7 900 000-00-00</a>
+            </div>
+            <div class="contact-card__line">
+              <span>Мессенджеры</span>
+              <p>WhatsApp / Telegram по запросу</p>
+            </div>
+            <a class="button button--primary button--full" href="mailto:studio@rozhnikov.example">
+              Написать
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Александр Рожников</p>
+        <small>Front-end prototype for premium portfolio presentation</small>
+      </footer>
+    </div>
+
+    <!-- Work Detail Modal -->
+    <div class="modal" id="workModal" aria-hidden="true">
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal__close" type="button" aria-label="Закрыть" data-close-modal>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="modal__visual" id="modalVisual"></div>
+        <div class="modal__content">
+          <p class="eyebrow" id="modalMeta"></p>
+          <h3 id="modalTitle"></h3>
+          <p id="modalDescription"></p>
+          <div class="modal__details" id="modalDetails"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
