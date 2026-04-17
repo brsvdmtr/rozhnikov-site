@@ -16,16 +16,16 @@
   <body>
     <div class="page-shell">
       <header class="site-header">
-        <a class="site-mark" href="#hero" aria-label="Александр Рожников">
+        <a class="site-mark" href="#hero" aria-label="Александр Александрович Рожников">
           <span class="site-mark__monogram">AR</span>
           <span class="site-mark__text">
-            <strong>Александр Рожников</strong>
+            <strong>Александр А. Рожников</strong>
             <small>Скульптор</small>
           </span>
         </a>
 
         <nav class="site-nav" aria-label="Основная навигация">
-          <a href="#featured">Работы</a>
+          <a href="#directions">Работы</a>
           <a href="#about">О мастере</a>
           <a href="#recognition">Признание</a>
           <a href="#contact">Контакт</a>
@@ -37,48 +37,57 @@
         <section class="hero section" id="hero" data-reveal>
           <div class="hero__backdrop" aria-hidden="true">
             <div class="hero__aura"></div>
-            <div class="hero__artifact">
-              <div class="hero__artifact-core"></div>
-              <span class="hero__artifact-label">монументальная пластика</span>
+            <div class="hero__starfield">
+              <span class="hero__trace hero__trace--one"></span>
+              <span class="hero__trace hero__trace--two"></span>
+              <span class="hero__trace hero__trace--three"></span>
+              <span class="hero__star hero__star--one"></span>
+              <span class="hero__star hero__star--two"></span>
+              <span class="hero__star hero__star--three"></span>
+              <span class="hero__star hero__star--four"></span>
+              <span class="hero__star hero__star--five"></span>
+              <span class="hero__star hero__star--six"></span>
+              <span class="hero__star hero__star--seven"></span>
+              <span class="hero__star hero__star--eight"></span>
             </div>
           </div>
 
           <div class="hero__content">
             <p class="eyebrow">Городская, монументальная и интерьерная скульптура</p>
-            <h1>Александр Рожников</h1>
+            <h1>Александр Александрович Рожников</h1>
             <p class="hero__lead">
               Скульптор. Монументальная, городская и интерьерная пластика.
             </p>
             <p class="hero__text">
-              Работы для общественных пространств, частных коллекций и памятных
-              проектов, где художественная выразительность сочетается с архитектурным
-              масштабом и уважением к месту.
+              Работы для общественных пространств, частных коллекций, мемориалов и
+              памятников, где художественная выразительность сочетается с
+              архитектурным масштабом и уважением к месту.
             </p>
 
             <div class="hero__actions">
-              <a class="button button--primary" href="#featured">Смотреть работы</a>
+              <a class="button button--primary" href="#directions">Смотреть работы</a>
               <a class="button button--ghost" href="#contact">Связаться</a>
             </div>
           </div>
 
           <aside class="hero__panel">
             <div class="hero__panel-top">
-              <span>Избранная практика</span>
-              <strong>Пластика как часть пространства</strong>
+              <span>Основные направления</span>
+              <strong>Ключевые форматы художественной практики</strong>
             </div>
 
             <div class="hero__metrics">
               <article>
+                <strong>Мемориалы и памятники</strong>
+                <p>Память, монументальность и уважение к историческому образу.</p>
+              </article>
+              <article>
                 <strong>Общественные пространства</strong>
-                <p>Городские акценты, мемориальные ансамбли, архитектурные доминанты.</p>
+                <p>Городские акценты, мемориальные ансамбли и архитектурные доминанты.</p>
               </article>
               <article>
                 <strong>Частные коллекции</strong>
                 <p>Камерные работы с музейной пластической дисциплиной и фактурой.</p>
-              </article>
-              <article>
-                <strong>Памятные проекты</strong>
-                <p>Сдержанный образ, уважение к истории, точная художественная интонация.</p>
               </article>
             </div>
           </aside>
@@ -98,7 +107,8 @@
 
           <div class="map-showcase">
             <div class="map-canvas" aria-label="Схематичная карта работ">
-              <div class="map-canvas__grid"></div>
+              <div class="map-canvas__glow"></div>
+              <div class="map-canvas__links" id="mapLinks"></div>
               <div class="map-canvas__contour map-canvas__contour--one"></div>
               <div class="map-canvas__contour map-canvas__contour--two"></div>
               <div class="map-canvas__points" id="mapPoints"></div>
@@ -115,7 +125,8 @@
             <h2>Портфолио, собранное по типам художественных задач</h2>
             <p>
               Структура помогает быстро перейти к нужному масштабу проекта: от
-              городской пластики до интерьерных объектов и памятных знаков.
+              мемориалов и памятников до интерьерных объектов, надгробий и
+              авторских знаков.
             </p>
           </div>
 
@@ -126,12 +137,12 @@
         <section class="section" id="featured" data-reveal>
           <div class="section-copy section-copy--split">
             <div>
-              <p class="eyebrow">Избранные работы</p>
-              <h2>Curated portfolio ключевых проектов</h2>
+              <p class="eyebrow">Знаковые встречи</p>
+              <h2>Профессиональный контекст и люди, с которыми связан путь мастера</h2>
             </div>
             <p>
-              Не поток изображений, а отобранные примеры, где видны масштаб,
-              контекст и художественная дисциплина.
+              Вместо еще одной витрины работ этот блок показывает культурный и
+              профессиональный круг: встречи, награждения и моменты публичного признания.
             </p>
           </div>
 
@@ -150,9 +161,10 @@
             <p class="eyebrow">О мастере</p>
             <h2>Автор, работающий на пересечении художественной пластики и городской памяти</h2>
             <p class="about-copy__lead">
-              Практика Александра Рожникова соединяет монументальность, точность формы
-              и уважение к архитектурному контексту. В центре внимания не эффект,
-              а образ, который сохраняет достоинство времени и пространства.
+              Практика Александра Александровича Рожникова соединяет монументальность,
+              точность формы и профессиональный посыл скульптурной школы. В центре
+              внимания не эффект, а образ, который сохраняет достоинство времени,
+              пространства и памяти.
             </p>
 
             <div class="about-facts" id="aboutFacts"></div>
@@ -163,12 +175,12 @@
         <section class="section" id="recognition" data-reveal>
           <div class="section-copy section-copy--split">
             <div>
-              <p class="eyebrow">Признание</p>
-              <h2>Профессиональный и культурный статус</h2>
+              <p class="eyebrow">Награды и признание</p>
+              <h2>Профессиональный статус, звания и культурный вес</h2>
             </div>
             <p>
-              Блок доверия собран как editorial-лента: награды, выставки,
-              публикации, коллекции и институциональное внимание.
+              Здесь собраны звания, академический статус, награды и признаки
+              институционального доверия, которые важны для восприятия мастера.
             </p>
           </div>
 
@@ -199,9 +211,9 @@
               <h2>Материал, ремесло и производственная дисциплина</h2>
             </div>
             <p>
-              Сильный визуальный блок о том, что за автором стоит не только идея,
-              но и реальный путь воплощения: моделирование, литейная культура,
-              ручная доработка и монтаж.
+              За автором стоит не только художественная идея, но и реальная
+              производственная база: работа в мягком материале, металл, камень,
+              ручная доработка и установка готового изделия.
             </p>
           </div>
 
@@ -210,10 +222,10 @@
             <article class="workshop-note">
               <span class="eyebrow eyebrow--muted">Производственная база</span>
               <p>
-                Мастерская рассчитана на работу с крупным форматом, фактурными
-                материалами и несколькими стадиями исполнения. Это позволяет вести
-                проект последовательно: от модели и инженерной подготовки до
-                финишной пластической обработки и установки.
+                Производственная работа выстраивается без привязки к одной точке:
+                крупный формат, камень, металл и монтаж собираются в единую цепочку.
+                Это подчеркивает, что автор способен вести не только камерные, но и
+                масштабные проекты.
               </p>
             </article>
           </div>
@@ -227,8 +239,8 @@
               <h2>Публикации и события</h2>
             </div>
             <p>
-              Раздел собран как curated media, без ощущения новостной ленты и
-              шумной редакционной подачи.
+              Раздел собран как curated media, а в следующей версии может
+              автоматически подтягивать выбранные публикации и события из VK.
             </p>
           </div>
 
